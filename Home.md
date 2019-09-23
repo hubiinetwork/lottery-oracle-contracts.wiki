@@ -20,7 +20,9 @@
 
 * Assure you own stake tokens by calling StakeToken's `balanceOf(address account)` function.
   * If you don't have stake tokens we'll mint for you. Current minters are Mark and Jens Ivar.
-* Assign allowance to _Oracle_ by calling StakeToken's `approve(address spender, uint256 amount)` function Oracle's address and amount greater than or equal to the amount you want to stake. If you want to stake multiple times you can approve of allowance equal to the total amount to be staked. **Note that all monetary interactions with resolution engines (i.e. stake, stage and withdraw) are triggered by transactions to Oracle. Hence Oracle is the contract that needs approval in StakeToken. Approving of a resolution engine is a waste of gas and will not enable staking.** 
+* Assign allowance to _Oracle_ by calling StakeToken's `approve(address spender, uint256 amount)` function Oracle's address and amount greater than or equal to the amount you want to stake.
+  * If you want to stake multiple times you can approve of allowance equal to the total amount to be staked. 
+  * **Note that all monetary interactions with resolution engines (i.e. stake, stage and withdraw) are triggered by transactions to Oracle. Hence Oracle is the contract that needs approval in StakeToken. Approving of a resolution engine is a waste of gas and will not enable staking.** 
 * Stake tokens by calling Oracle's `stake(address _resolutionEngine, uint256 _verificationPhaseNumber, bool _status, uint256 _amount)` function.
 * Call the metrics functions of the respective resolution engine:
   * `metricsByWallet(address _wallet)`
