@@ -4,6 +4,7 @@
 
 ### Active/testable
 * [v1.0.0-ropsten.6](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.6)
+* [v1.0.0-ropsten.7](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.7)
 
 ### Deprecated
 * [v1.0.0-ropsten.1](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.1) 
