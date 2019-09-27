@@ -41,5 +41,6 @@
 * You may also inspect the state of both open and closed verification phases by the resolution engine's function `verificationPhaseByPhaseNumber(uint256 _verificationPhaseNumber)`
   * Values of `state`: `0` = unopened, `1` = opened (i.e. active, accepting stakes), `2` = closed
   * Values of `result`: `0`= null (no result), `1` = true, `2` = false
-* You may stage payout with Oracle's function `stagePayout(address _resolutionEngine, uint256 _firstVerificationPhaseNumber, uint256 _lastVerificationPhaseNumber)`.
+* You may stage payout from closed verification phases with Oracle's function `stagePayout(address _resolutionEngine, uint256 _firstVerificationPhaseNumber, uint256 _lastVerificationPhaseNumber)`.
+* You may stage stake overage, i.e. surplus above which the resolution engine needed to resolve its maket, with Oracle's function `stageStake(address _resolutionEngine, uint256 _firstVerificationPhaseNumber, uint256 _lastVerificationPhaseNumber)`.
 * Finally you may withdraw with Oracle's function `withdraw(address _resolutionEngine, uint256 _amount)`.
