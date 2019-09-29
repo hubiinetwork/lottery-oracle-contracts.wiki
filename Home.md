@@ -1,4 +1,4 @@
-# Welcome to the lotter oracle contracts wiki
+# Welcome to the Lottery Oracle Contracts Wiki
 
 ## Tests
 
