@@ -9,13 +9,11 @@
 ## Configuration
 
 * NaiveTotalResolutionEngine 
-  * v1.0.0-ropsten.1 - v1.0.0-ropsten.3
-    * `amount = 1000` (I.e. the market will resolve if there is 1000 tokens staked in either direction)
+  * `amount = 1000` (I.e. the market will resolve if there is 1000 tokens staked in either direction)
 * AlphaBetaGammaResolutionEngine
-  * v1.0.0-ropsten.2 - v1.0.0-ropsten.3
-    * `alpha = 2` ("The total number of tokens staked on the market is more than alpha times the number of tokens posted for the Bounty")
-    * `beta = 60%` ("The percentage of tokens staked on either option across the market exceeds beta %") 
-    * `gamma = 3` ("The total number of addresses staking tokens exceeds gamma")
+  * `alpha = 2` ("The total number of tokens staked on the market is more than alpha times the number of tokens posted for the Bounty")
+  * `beta = 60%` ("The percentage of tokens staked on either option across the market exceeds beta %") 
+  * `gamma = 3` ("The total number of addresses staking tokens exceeds gamma")
 
 ## Howto
 
