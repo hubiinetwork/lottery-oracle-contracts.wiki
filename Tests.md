@@ -3,15 +3,8 @@
 ## Suites of contracts on Ropsten
 
 ### Active/testable
-* [v1.0.0-ropsten.6](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.6)
-* [v1.0.0-ropsten.7](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.7)
-
-### Deprecated
-* [v1.0.0-ropsten.1](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.1) 
-* [v1.0.0-ropsten.2](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.2)
-* [v1.0.0-ropsten.3](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.3)
-* [v1.0.0-ropsten.4](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.4)
-* [v1.0.0-ropsten.5](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.0.0-ropsten.5)
+* [v1.1.1-ropsten.1](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.1.1-ropsten.1)
+* [v1.1.1-ropsten.2](https://github.com/hubiinetwork/lottery-oracle-contracts/releases/tag/v1.1.2-ropsten.2)
 
 ## Configuration
 
