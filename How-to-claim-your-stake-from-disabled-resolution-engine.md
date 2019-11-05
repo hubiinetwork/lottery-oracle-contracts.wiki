@@ -10,19 +10,19 @@ If, however, the resolution engine may not be saved by other means the engine ma
 
 # Claim stake workflow
 
-## Stage the stake
+## 1. Stage the stake
 
 Invoke `Oracle.stageStake(address _resolutionEngine)` with the resolution engine's address as argument.
 
 [[images/oracle-stage-stake.png]]
 
-## View your staged amount
+## 2. View your staged amount
 
 Call `Oracle.stagedAmountByWallet(address _resolutionEngine, address _wallet)` with the resolution engine's as well as your own wallet's addresses as arguments.
 
 [[images/oracle-staged-amount-by-wallet.png]]
 
-## Withdraw
+## 3. Withdraw
 
 Invoke `Oracle.withdraw(address _resolutionEngine, uint256 _amount)` with the resolution engine's address and withdrawal amount as arguments. Naturally the value of `_amount` can not be greater than the staged amount obtained above.
 
