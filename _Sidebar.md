@@ -1,2 +1,5 @@
+* [[Home|Home]]
 * [[How to...|How-to...]]
   * [[How to sign with MetaMask at Etherscan|How-to-sign-with-MetaMask-at-Etherscan]]
+  * [[How to claim your stake from disabled resolution engine|How-to-claim-your-stake-from-disabled-resolution-engine]]
+* [[Tests|Tests]]
