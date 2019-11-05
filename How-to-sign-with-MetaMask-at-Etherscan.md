@@ -4,7 +4,7 @@
 
 Instructions for the installation of MetaMask may be found at [metamask.io](https://metamask.io/).
 
-After installation set it a wallet by creating new wallet, importing software from else or connecting to hardware wallet. Finally in MetaMask choose the Ethereum network to operate on.
+After installation set up a wallet by creating a new wallet, importing software wallet from elsewhere or connecting to hardware wallet. Finally in MetaMask choose the Ethereum network to operate on.
 
 ## Connect Etherscan to MetaMask
 
