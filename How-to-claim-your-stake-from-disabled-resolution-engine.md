@@ -10,19 +10,23 @@ If, however, the resolution engine may not be saved by other means the engine ma
 
 # Claim stake workflow
 
-## 1. Stage the stake
+## General considerations
+
+In order to invoke state changing functions you need to be able to sign transactions. Please see [[How to sign with MetaMask at Etherscan|How-to-sign-with-metamask-at-etherscan]] for details. The steps involving transaction signatures below are depicted with Etherscan's interface.
+
+## Stage the stake
 
 Invoke `Oracle.stageStake(address _resolutionEngine)` with the resolution engine's address as argument.
 
 [[images/oracle-stage-stake.png]]
 
-## 2. View your staged amount
+## View your staged amount
 
 Call `Oracle.stagedAmountByWallet(address _resolutionEngine, address _wallet)` with the resolution engine's as well as your own wallet's addresses as arguments.
 
 [[images/oracle-staged-amount-by-wallet.png]]
 
-## 3. Withdraw
+## Withdraw
 
 Invoke `Oracle.withdraw(address _resolutionEngine, uint256 _amount)` with the resolution engine's address and withdrawal amount as arguments. Naturally the value of `_amount` can not be greater than the staged amount obtained above.
 
