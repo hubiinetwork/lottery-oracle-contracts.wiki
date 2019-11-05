@@ -2,12 +2,12 @@
 
 ## Set up MetaMask
 
-Instructions for the installation of MetaMask may be found at [metamask.io|https://metamask.io/].
+Instructions for the installation of MetaMask may be found at [metamask.io](https://metamask.io/).
 
 After installation set it a wallet by creating new wallet, importing software from else or connecting to hardware wallet. Finally in MetaMask choose the Ethereum network to operate on.
 
 ## Connect Etherscan to MetaMask
 
-Etherscan makes use of MetaMask's [Web3|https://github.com/ethereum/web3.js] provider to sign and send transactions to the Ethereum network that MetaMask is connected to. In the _Write Contract_ tab of Etherscans _Contract_ interface click `Connect to Web3`
+Etherscan makes use of MetaMask's [Web3](https://github.com/ethereum/web3.js) provider to sign and send transactions to the Ethereum network that MetaMask is connected to. In the _Write Contract_ tab of Etherscans _Contract_ interface click `Connect to Web3`.
 
 [[images/etherscan-connect-to-web3.png]]
