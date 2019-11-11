@@ -12,7 +12,7 @@ If, however, the resolution engine may not be saved by other means the engine ma
 
 ## General considerations
 
-In order to invoke state changing functions you need to be able to sign transactions. Please see [[How to sign with MetaMask at Etherscan|How-to-sign-with-metamask-at-etherscan]] for details. The steps below, some of which involve signing transactions to _write_ to the contract, are depicted with Etherscan's interface.
+In order to invoke state changing functions you need to be able to sign transactions. Please see [[How to sign with MetaMask at Etherscan|How-to-sign-with-metamask-at-etherscan]] for details including a.o. the important selection of appropriate gas price for your transaction. The steps below, some of which involve signing transactions to _write_ to the contract, are depicted with Etherscan's interface.
 
 ## Stage the stake
 
