@@ -2,7 +2,7 @@
 
 ## How-tos
 
-Please dive into our [[How-tos|How-to...]] to gain knowledge about how to interact with the lottery oracle contracts.
+Please dive into our [[How-tos|How-tos]] to gain knowledge about how to interact with the lottery oracle contracts.
 
 ## Tests
 
