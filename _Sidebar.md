@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * [[How to...|How-tos]]
   * [[...sign with MetaMask at Etherscan|How-to-sign-with-MetaMask-at-Etherscan]]
+  * [[...claim your payout from resolution engine|How-to-claim-your-payout-from-resolution-engine]]  
   * [[...claim your stake from disabled resolution engine|How-to-claim-your-stake-from-disabled-resolution-engine]]
 * [[Tests|Tests]]

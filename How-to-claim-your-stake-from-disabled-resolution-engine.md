@@ -22,7 +22,7 @@ Invoke `Oracle.stageStake(address _resolutionEngine)` with the resolution engine
 
 ## View your staged amount
 
-Call `Oracle.stagedAmountByWallet(address _resolutionEngine, address _wallet)` with the resolution engine's as well as your own wallet's addresses as arguments.
+Call `Oracle.stagedAmountByWallet(address _resolutionEngine, address _wallet)` with the resolution engine's as well as your own wallet's addresses as arguments. Note that the staged amount may have contributions from both staged payouts and staged stakes.
 
 [[images/oracle-staged-amount-by-wallet.png]]
 
